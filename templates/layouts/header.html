@@ -1,0 +1,38 @@
+{% load static %}
+
+<div class="top-ticker">
+	<button class="ticker-btn"><i class="fas fa-chevron-left"></i></button>
+	<span>БЕСПЛАТНАЯ ДОСТАВКА ПО СТРАНЕ ЗА 2 ДНЯ</span>
+	<button class="ticker-btn"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<header class="shop-header">
+	<div class="header-inner">
+		<div class="logo-area">
+			<a href="{% url 'index' %}" class="affa-logo">Affa Jewellery</a>
+		</div>
+
+		<input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+
+		<label for="burger-toggle" class="burger-label">
+			<span></span>
+			<span></span>
+			<span></span>
+		</label>
+
+		<nav class="shop-nav">
+			<a href="{% url 'earrings' %}">Серьги</a>
+			<a href="{% url 'bracelets' %}">Браслеты</a>
+			<a href="{% url 'rings' %}">Кольца</a>
+			<a href="{% url 'necklace' %}">Ожерелья</a>
+			<a href="{% url 'contacts' %}">Контакты</a>
+			<a href="https://www.instagram.com/">Инстаграм</a>
+		</nav>
+
+		<div class="header-icons">
+			<i style="color: black" class="bi bi-whatsapp"></i>
+			<i class="bi bi-whatsapp"></i>
+			<i class="bi bi-whatsapp"></i>
+		</div>
+	</div>
+</header>
